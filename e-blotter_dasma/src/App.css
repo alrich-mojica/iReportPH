@@ -1,0 +1,25 @@
+
+.home-container{
+    height: 100vh;
+    width: 100vw;
+    padding: 0px;
+    overflow: hidden;
+    background: #242424;
+   
+}
+
+.logo-center{
+   margin: 0 ;
+   position: absolute;
+
+}
+.asd {
+    opacity: 80%;
+    height: 100vh;
+    width: 100vw;
+    transform: scale(2);
+    transform-origin: top left;
+    margin-left: 65vw;
+    margin-top: 15px;
+}
+

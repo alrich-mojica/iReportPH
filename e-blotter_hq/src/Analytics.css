@@ -1,0 +1,24 @@
+.chart-container {
+    max-width: 90%;
+    height:77vh;
+    margin: 10vh auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px #393E46;
+  }
+  
+  .chart-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0px;
+    text-align: center;
+    color: #333;
+  }
+  .total{
+    color: #424242;
+    position: absolute;
+    top: 15vh;
+    right: 8vw;
+    font-size: 20px;
+  }
